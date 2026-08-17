@@ -144,13 +144,19 @@
 
         @media (max-width: 768px) {
             .card {
-                border-radius: 0;
+                border-radius: 28px;
                 padding: 18px 15px;
                 min-height: auto;
                 height: auto;
-                border-left: none;
-                border-right: none;
                 aspect-ratio: auto;
+                border: 1px solid rgba(234, 230, 223, 0.5);
+            }
+        }
+
+        @media (max-width: 400px) {
+            .card {
+                border-radius: 20px;
+                padding: 16px 12px;
             }
         }
 
@@ -187,7 +193,7 @@
             display: none;
         }
 
-        /* ===== КАРТОЧКА 1 — ЗАФИКСИРОВАНА ===== */
+        /* ===== КАРТОЧКА 1 ===== */
         .card-1 {
             background: linear-gradient(180deg, rgba(252, 251, 249, 0.95) 0%, rgba(237, 233, 225, 0.95) 100%);
         }
@@ -359,11 +365,29 @@
             }
         }
 
-        /* ===== КАРТОЧКА 2 — ЗАФИКСИРОВАНА ===== */
+        /* ===== КАРТОЧКА 2 ===== */
         .card-2 {
             background: linear-gradient(180deg, rgba(254, 253, 252, 0.95) 0%, rgba(242, 238, 232, 0.95) 100%);
             display: flex;
             flex-direction: column;
+        }
+
+        @media (max-width: 768px) {
+            .card-2 {
+                padding: 20px 16px;
+                margin: 0;
+                border-radius: 28px;
+                border: 1px solid rgba(191, 168, 149, 0.2);
+                box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+                background: rgba(255, 255, 255, 0.96);
+            }
+        }
+
+        @media (max-width: 400px) {
+            .card-2 {
+                padding: 16px 12px;
+                border-radius: 20px;
+            }
         }
 
         .card-2 .brand-logo img {
@@ -373,19 +397,25 @@
 
         @media (max-width: 768px) {
             .card-2 .brand-logo img {
-                width: 65px;
-                height: 65px;
+                width: 75px;
+                height: 75px;
             }
         }
 
-        /* ===== ТАБЫ — ЗАФИКСИРОВАНЫ ПО ЦЕНТРУ ===== */
+        @media (max-width: 400px) {
+            .card-2 .brand-logo img {
+                width: 60px;
+                height: 60px;
+            }
+        }
+
         .card-2 .tabs {
             display: flex;
-            gap: 8px;
+            gap: 6px;
             margin-bottom: 12px;
-            justify-content: center;
+            justify-content: flex-start;
             align-items: center;
-            flex-wrap: nowrap;
+            flex-wrap: wrap;
             z-index: 10;
             width: 100%;
             flex-shrink: 0;
@@ -407,15 +437,15 @@
 
         @media (max-width: 768px) {
             .card-2 .tab-btn {
-                font-size: 10px;
-                padding: 5px 14px;
+                font-size: 11px;
+                padding: 6px 14px;
             }
         }
 
         @media (max-width: 400px) {
             .card-2 .tab-btn {
-                font-size: 9px;
-                padding: 4px 10px;
+                font-size: 10px;
+                padding: 5px 10px;
             }
         }
 
@@ -469,15 +499,15 @@
 
         @media (max-width: 768px) {
             .card-2 .squares-grid {
-                max-width: 300px;
-                gap: 12px;
+                max-width: 360px;
+                gap: 14px;
             }
         }
 
         @media (max-width: 400px) {
             .card-2 .squares-grid {
-                max-width: 260px;
-                gap: 10px;
+                max-width: 300px;
+                gap: 12px;
             }
         }
 
@@ -489,6 +519,21 @@
             border: 3px solid #ffffff;
             position: relative;
             background: #ffffff;
+        }
+
+        @media (max-width: 768px) {
+            .card-2 .square-item {
+                border-radius: 18px;
+                border-width: 4px;
+                box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+            }
+        }
+
+        @media (max-width: 400px) {
+            .card-2 .square-item {
+                border-radius: 14px;
+                border-width: 3px;
+            }
         }
 
         .card-2 .square-item .slide {
@@ -508,7 +553,6 @@
             display: block;
         }
 
-        /* ЗАДЕРЖКИ ДЛЯ 4 КВАДРАТОВ */
         .card-2 .square-1 .slide:nth-child(1) { animation-delay: 0s; }
         .card-2 .square-1 .slide:nth-child(2) { animation-delay: 8s; }
         .card-2 .square-1 .slide:nth-child(3) { animation-delay: 16s; }
@@ -605,15 +649,15 @@
 
         @media (max-width: 768px) {
             .card-2 .ingredients-row {
-                gap: 16px;
-                max-width: 300px;
+                gap: 20px;
+                max-width: 360px;
             }
         }
 
         @media (max-width: 400px) {
             .card-2 .ingredients-row {
-                gap: 12px;
-                max-width: 260px;
+                gap: 16px;
+                max-width: 300px;
             }
         }
 
@@ -625,7 +669,16 @@
         }
 
         .card-2 .ingredients-row .ingredient-block h4 {
-            font-size: clamp(9px, 1.1vw, 12px);
+            font-size: clamp(10px, 1.1vw, 12px);
+        }
+
+        @media (max-width: 768px) {
+            .card-2 .ingredients-row .ingredient-block h4 {
+                font-size: clamp(11px, 1.4vw, 14px);
+            }
+            .card-2 .ingredients-row .ingredient-block p {
+                font-size: clamp(10px, 1.1vw, 12px);
+            }
         }
 
         .card-2 .ingredients-row .ingredient-block p {
@@ -667,18 +720,19 @@
 
         @media (max-width: 768px) {
             .card-2 .center-badge {
-                padding: 5px 14px;
-                font-size: clamp(12px, 1.8vw, 18px);
-                border-radius: 30px;
+                padding: 7px 20px;
+                font-size: clamp(16px, 2.2vw, 22px);
+                border-radius: 35px;
+                letter-spacing: 2px;
             }
         }
 
         @media (max-width: 400px) {
             .card-2 .center-badge {
-                padding: 4px 12px;
-                font-size: clamp(11px, 1.5vw, 14px);
-                border-radius: 25px;
-                letter-spacing: 0.8px;
+                padding: 6px 16px;
+                font-size: clamp(14px, 1.8vw, 18px);
+                border-radius: 30px;
+                letter-spacing: 1.2px;
             }
         }
 
@@ -695,12 +749,11 @@
             background-clip: text;
         }
 
-        /* ===== ХАРАКТЕРИСТИКИ — ЗАФИКСИРОВАНЫ ===== */
         .card-2 .chars-grid {
             display: flex;
             flex-direction: column;
-            gap: 5px;
-            padding: 10px 0;
+            gap: 4px;
+            padding: 6px 0;
             flex: 1 1 auto;
             justify-content: center;
             min-height: 0;
@@ -710,17 +763,27 @@
         .card-2 .chars-row {
             display: flex;
             justify-content: space-between;
-            padding: 5px 0;
+            padding: 4px 0;
             border-bottom: 1px solid rgba(0,0,0,0.05);
             font-size: clamp(11px, 1.2vw, 13px);
             flex-shrink: 0;
             width: 100%;
+            gap: 8px;
         }
 
         @media (max-width: 768px) {
             .card-2 .chars-row {
-                font-size: clamp(10px, 1.3vw, 12px);
+                font-size: clamp(12px, 1.4vw, 14px);
+                padding: 5px 0;
+                gap: 10px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .card-2 .chars-row {
+                font-size: clamp(10px, 1.2vw, 12px);
                 padding: 4px 0;
+                gap: 6px;
             }
         }
 
@@ -728,6 +791,7 @@
             color: #777;
             font-weight: 500;
             flex-shrink: 0;
+            text-align: left;
         }
 
         .card-2 .chars-row .value {
@@ -747,12 +811,11 @@
             font-weight: 800;
         }
 
-        /* ===== ЛОГИСТИКА — ЗАФИКСИРОВАНА ===== */
         .card-2 .logistics-grid {
             display: flex;
             flex-direction: column;
-            gap: 4px;
-            padding: 8px 0;
+            gap: 3px;
+            padding: 6px 0;
             flex: 1 1 auto;
             justify-content: center;
             min-height: 0;
@@ -762,17 +825,27 @@
         .card-2 .log-row {
             display: flex;
             justify-content: space-between;
-            padding: 4px 0;
+            padding: 3px 0;
             border-bottom: 1px solid rgba(0,0,0,0.04);
             font-size: clamp(11px, 1.2vw, 13px);
             flex-shrink: 0;
             width: 100%;
+            gap: 8px;
         }
 
         @media (max-width: 768px) {
             .card-2 .log-row {
-                font-size: clamp(10px, 1.3vw, 12px);
+                font-size: clamp(12px, 1.4vw, 14px);
+                padding: 4px 0;
+                gap: 10px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .card-2 .log-row {
+                font-size: clamp(10px, 1.2vw, 12px);
                 padding: 3px 0;
+                gap: 6px;
             }
         }
 
@@ -780,6 +853,7 @@
             color: #777;
             font-weight: 500;
             flex-shrink: 0;
+            text-align: left;
         }
 
         .card-2 .log-row .value {
@@ -807,6 +881,20 @@
             width: 100%;
         }
 
+        @media (max-width: 768px) {
+            .card-2 .logistics-grid .min-order {
+                font-size: clamp(13px, 1.6vw, 16px);
+                padding: 10px 16px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .card-2 .logistics-grid .min-order {
+                font-size: clamp(11px, 1.3vw, 13px);
+                padding: 8px 12px;
+            }
+        }
+
         .card-2 .logistics-grid .min-order span {
             color: #bfa895;
         }
@@ -814,106 +902,287 @@
         /* ===== КАРТОЧКА 3 ===== */
         .card-3 {
             background: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(245, 242, 236, 0.95) 100%);
-        }
-
-        .card-3 .title {
-            font-family: 'Unbounded', sans-serif;
-            font-size: clamp(22px, 4vw, 28px);
-            font-weight: 800;
-            line-height: 1.15;
-            margin-bottom: 6px;
-            flex-shrink: 0;
-        }
-
-        @media (min-width: 769px) {
-            .card-3 .title {
-                font-size: clamp(20px, 4vw, 25px);
-            }
-        }
-
-        .card-3 .subtitle {
-            font-size: clamp(12px, 1.3vw, 14px);
-            color: #555;
-            font-weight: 500;
-            margin-bottom: 12px;
-            line-height: 1.3;
-            flex-shrink: 0;
-        }
-
-        .card-3 .product-mockup-area {
-            position: relative;
-            flex: 1 1 auto;
             display: flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 0;
-        }
-
-        .card-3 .box-mockup {
-            width: 100%;
-            max-width: 220px;
-            border-radius: 12px;
-            height: auto;
-            max-height: 100%;
-            object-fit: contain;
+            flex-direction: column;
         }
 
         @media (max-width: 768px) {
-            .card-3 .box-mockup {
-                max-width: 180px;
+            .card-3 {
+                border-radius: 28px;
+                border: 1px solid rgba(234, 230, 223, 0.5);
             }
         }
 
         @media (max-width: 400px) {
-            .card-3 .box-mockup {
-                max-width: 150px;
+            .card-3 {
+                border-radius: 20px;
             }
         }
 
-        .pointer-tag {
-            position: absolute;
-            background: #fff;
-            border: 1px solid #dcd7ce;
-            padding: 4px 10px;
-            border-radius: 14px;
-            font-size: 9px;
-            font-weight: 700;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-            line-height: 1.2;
-            text-align: center;
-            color: #222;
+        .card-3 .card-topbar {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            margin-bottom: 8px;
+            flex-shrink: 0;
         }
 
-        .pt-style-pkg { top: 15px; left: 0; }
-        .pt-transparent-pkg { bottom: 20px; left: 0; }
-        .pt-instructions { bottom: 10px; right: 0; }
+        .card-3 .card-title {
+            font-family: 'Unbounded', sans-serif;
+            font-size: clamp(22px, 4vw, 28px);
+            font-weight: 800;
+            color: #1a1a1a;
+            line-height: 1.15;
+            flex-shrink: 0;
+        }
+
+        @media (min-width: 769px) {
+            .card-3 .card-title {
+                font-size: clamp(20px, 4vw, 25px);
+            }
+        }
+
+        .card-3 .gallery-wrapper {
+            flex: 1 1 auto;
+            display: flex;
+            flex-direction: column;
+            min-height: 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-3 .gallery-track {
+            display: flex;
+            flex: 1 1 auto;
+            transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            min-height: 0;
+        }
+
+        .card-3 .gallery-slide {
+            flex: 0 0 100%;
+            min-height: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 4px 0;
+        }
+
+        .card-3 .gallery-slide img {
+            width: 100%;
+            height: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            border-radius: 12px;
+            background: #f8f6f2;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+        }
+
+        .card-3 .nav-arrows {
+            display: none;
+            justify-content: center;
+            align-items: center;
+            gap: 16px;
+            padding-top: 10px;
+            flex-shrink: 0;
+        }
+
+        @media (min-width: 769px) {
+            .card-3 .nav-arrows {
+                display: flex;
+            }
+        }
+
+        .card-3 .nav-arrow {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 2px solid #bfa895;
+            background: rgba(255,255,255,0.6);
+            backdrop-filter: blur(4px);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: #555;
+            transition: all 0.3s ease;
+            user-select: none;
+            font-weight: 700;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .card-3 .nav-arrow:hover {
+            background: #bfa895;
+            color: #fff;
+            border-color: #bfa895;
+        }
+
+        .card-3 .nav-arrow:active {
+            transform: scale(0.92);
+        }
+
+        .card-3 .nav-dots {
+            display: flex;
+            gap: 6px;
+            align-items: center;
+        }
+
+        .card-3 .nav-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #d5cfc7;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .card-3 .nav-dot.active {
+            background: #bfa895;
+            width: 20px;
+            border-radius: 4px;
+        }
+
+        .card-3 .swipe-hint {
+            display: none;
+            position: absolute;
+            right: 8px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 10;
+            padding: 10px 12px;
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border-radius: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            font-family: 'Unbounded', sans-serif;
+            font-size: 12px;
+            font-weight: 700;
+            color: #1a1a1a;
+            letter-spacing: 0.5px;
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            pointer-events: none;
+            opacity: 0.7;
+            transition: opacity 1s ease;
+            
+            background: linear-gradient(135deg, #1a1a2e 0%, #2d2d44 15%, #6b4c6b 30%, #b8867a 45%, #d4a88a 55%, #b8867a 65%, #6b4c6b 80%, #2d2d44 90%, #1a1a2e 100%);
+            background-size: 300% 300%;
+            animation: pearlShimmer 7s ease-in-out infinite;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .card-3 .swipe-hint::after {
+            content: '→';
+            display: block;
+            writing-mode: horizontal-tb;
+            font-size: 18px;
+            margin-top: 4px;
+            -webkit-text-fill-color: transparent;
+            background: inherit;
+            -webkit-background-clip: text;
+            background-clip: text;
+        }
 
         @media (max-width: 768px) {
-            .pt-style-pkg { top: 10px; font-size: 8px; padding: 3px 8px; }
-            .pt-transparent-pkg { bottom: 10px; font-size: 8px; padding: 3px 8px; }
-            .pt-instructions { bottom: 5px; right: 0; font-size: 8px; padding: 3px 8px; }
+            .card-3 .swipe-hint {
+                display: block;
+                right: 6px;
+                padding: 8px 10px;
+                font-size: 10px;
+            }
+            .card-3 .swipe-hint::after {
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .card-3 .swipe-hint {
+                right: 4px;
+                padding: 6px 8px;
+                font-size: 9px;
+            }
+            .card-3 .swipe-hint::after {
+                font-size: 12px;
+            }
+        }
+
+        .card-3 .swipe-hint.hidden {
+            opacity: 0;
+            transition: opacity 0.8s ease;
+        }
+
+        .card-3 .touch-indicator {
+            display: none;
+            position: absolute;
+            bottom: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 10;
+            padding: 4px 14px;
+            background: rgba(255,255,255,0.3);
+            backdrop-filter: blur(4px);
+            border-radius: 20px;
+            font-size: 9px;
+            color: #999;
+            font-weight: 500;
+            letter-spacing: 0.3px;
+            pointer-events: none;
+        }
+
+        @media (max-width: 768px) {
+            .card-3 .touch-indicator {
+                display: block;
+            }
         }
 
         /* ===== КАРТОЧКА 4 ===== */
         .card-4 {
             background: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 246, 242, 0.95) 100%);
+            display: flex;
+            flex-direction: column;
         }
 
-        .card-4 .title {
+        @media (max-width: 768px) {
+            .card-4 {
+                border-radius: 28px;
+                border: 1px solid rgba(234, 230, 223, 0.5);
+            }
+        }
+
+        @media (max-width: 400px) {
+            .card-4 {
+                border-radius: 20px;
+            }
+        }
+
+        .card-4 .card-topbar {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            margin-bottom: 8px;
+            flex-shrink: 0;
+        }
+
+        .card-4 .card-title {
             font-family: 'Unbounded', sans-serif;
             font-size: clamp(20px, 4vw, 24px);
             font-weight: 800;
-            text-align: center;
-            margin-bottom: 12px;
+            color: #1a1a1a;
+            line-height: 1.15;
             flex-shrink: 0;
         }
 
         .card-4 .grid-2x2 {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 12px;
-            flex: 1 1 auto;
+            gap: 10px;
+            flex-shrink: 0;
             min-height: 0;
+            margin-bottom: 10px;
         }
 
         .card-4 .grid-item {
@@ -951,6 +1220,419 @@
                 font-size: 8px;
                 padding: 3px 8px;
             }
+        }
+
+        /* КНОПКА RUSSKy */
+        .card-4 .recipes-toggle {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 14px 20px;
+            border-radius: 60px;
+            border: none;
+            background: linear-gradient(135deg, #1a1a2e 0%, #2d2d44 25%, #4a3a4a 50%, #6b4c6b 75%, #2d2d44 100%);
+            background-size: 300% 300%;
+            animation: pearlShimmer 7s ease-in-out infinite;
+            color: #fff;
+            font-family: 'Unbounded', sans-serif;
+            font-size: clamp(13px, 1.6vw, 18px);
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            flex-shrink: 0;
+            width: 100%;
+            letter-spacing: 0.5px;
+            box-shadow: 0 4px 20px rgba(26, 26, 46, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-4 .recipes-toggle::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05));
+            border-radius: 60px;
+            z-index: 0;
+        }
+
+        .card-4 .recipes-toggle:hover {
+            transform: translateY(-2px) scale(1.01);
+            box-shadow: 0 8px 30px rgba(26, 26, 46, 0.3);
+        }
+
+        .card-4 .recipes-toggle:active {
+            transform: scale(0.97);
+        }
+
+        .card-4 .recipes-toggle span {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .card-4 .recipes-toggle .icon {
+            font-size: clamp(18px, 2vw, 24px);
+            transition: transform 0.3s ease;
+        }
+
+        .card-4 .recipes-toggle.active .icon {
+            transform: rotate(180deg);
+        }
+
+        .card-4 .recipes-toggle .heart {
+            color: #e8b4b4;
+            animation: heartBeat 1.5s ease-in-out infinite;
+            display: inline-block;
+        }
+
+        @keyframes heartBeat {
+            0%, 100% { transform: scale(1); }
+            15% { transform: scale(1.2); }
+            30% { transform: scale(1); }
+            45% { transform: scale(1.15); }
+            60% { transform: scale(1); }
+        }
+
+        /* СПИСОК РЕЦЕПТОВ */
+        .card-4 .recipes-list {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94), opacity 0.4s ease, margin 0.4s ease;
+            opacity: 0;
+            margin-top: 0;
+            flex-shrink: 0;
+            width: 100%;
+        }
+
+        .card-4 .recipes-list.open {
+            max-height: 600px;
+            opacity: 1;
+            margin-top: 10px;
+        }
+
+        .card-4 .recipes-list ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .card-4 .recipes-list li {
+            padding: 12px 16px;
+            background: rgba(191, 168, 149, 0.08);
+            border-radius: 16px;
+            border: 1px solid rgba(191, 168, 149, 0.15);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(12px, 1.2vw, 15px);
+            font-weight: 600;
+            color: #1a1a1a;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .card-4 .recipes-list li:hover {
+            background: rgba(191, 168, 149, 0.18);
+            border-color: #bfa895;
+            transform: translateX(4px);
+        }
+
+        .card-4 .recipes-list li:active {
+            transform: scale(0.97);
+        }
+
+        .card-4 .recipes-list li .recipe-icon {
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .card-4 .recipes-list li .recipe-arrow {
+            margin-left: auto;
+            color: #bfa895;
+            font-size: 16px;
+            transition: transform 0.3s ease;
+        }
+
+        .card-4 .recipes-list li:hover .recipe-arrow {
+            transform: translateX(4px);
+        }
+
+        @media (max-width: 400px) {
+            .card-4 .recipes-list li {
+                padding: 10px 14px;
+                font-size: 11px;
+                border-radius: 14px;
+            }
+            .card-4 .recipes-list li .recipe-icon {
+                font-size: 15px;
+            }
+        }
+
+        /* ===== РЕЦЕПТ ВНУТРИ КАРТОЧКИ ===== */
+        .card-4 .recipe-detail {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94), opacity 0.5s ease, margin 0.5s ease;
+            opacity: 0;
+            margin-top: 0;
+            flex-shrink: 0;
+            width: 100%;
+        }
+
+        .card-4 .recipe-detail.open {
+            max-height: 1200px;
+            opacity: 1;
+            margin-top: 12px;
+        }
+
+        .card-4 .recipe-detail .recipe-header-detail {
+            margin-bottom: 12px;
+        }
+
+        .card-4 .recipe-detail .recipe-header-detail h3 {
+            font-family: 'Unbounded', sans-serif;
+            font-size: clamp(18px, 2.5vw, 26px);
+            font-weight: 800;
+            color: #1a1a1a;
+            margin-bottom: 4px;
+        }
+
+        .card-4 .recipe-detail .recipe-header-detail .subtitle-detail {
+            font-size: clamp(12px, 1.2vw, 15px);
+            color: #555;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .card-4 .recipe-detail .recipe-header-detail .ingredients-detail {
+            background: rgba(191, 168, 149, 0.08);
+            border-radius: 12px;
+            padding: 10px 14px;
+            font-size: clamp(11px, 1vw, 14px);
+            line-height: 1.6;
+        }
+
+        .card-4 .recipe-detail .recipe-header-detail .ingredients-detail strong {
+            font-family: 'Unbounded', sans-serif;
+            font-weight: 700;
+            color: #bfa895;
+            display: block;
+            margin-bottom: 2px;
+            font-size: clamp(12px, 1.1vw, 15px);
+        }
+
+        .card-4 .recipe-detail .recipe-header-detail .ingredients-detail span {
+            display: inline-block;
+            padding: 1px 8px;
+            background: rgba(255,255,255,0.5);
+            border-radius: 4px;
+            margin: 1px 3px 1px 0;
+            font-size: clamp(10px, 0.9vw, 13px);
+        }
+
+        .card-4 .recipe-detail .steps-gallery-detail {
+            position: relative;
+            overflow: hidden;
+            border-radius: 16px;
+            background: #f8f6f2;
+            margin: 6px 0 8px;
+        }
+
+        .card-4 .recipe-detail .steps-track-detail {
+            display: flex;
+            transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .card-4 .recipe-detail .step-slide-detail {
+            flex: 0 0 100%;
+            padding: 4px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-4 .recipe-detail .step-slide-detail .step-image-detail {
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            object-fit: cover;
+            border-radius: 14px;
+            background: #e8e3dc;
+            margin-bottom: 6px;
+        }
+
+        .card-4 .recipe-detail .step-slide-detail .step-label-detail {
+            font-size: clamp(11px, 1.1vw, 14px);
+            font-weight: 600;
+            color: #1a1a1a;
+            padding: 0 4px 4px 4px;
+            line-height: 1.4;
+        }
+
+        .card-4 .recipe-detail .step-slide-detail .step-label-detail .step-num-detail {
+            font-family: 'Unbounded', sans-serif;
+            color: #bfa895;
+            margin-right: 4px;
+        }
+
+        .card-4 .recipe-detail .steps-nav-detail {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            padding-top: 8px;
+            flex-shrink: 0;
+        }
+
+        .card-4 .recipe-detail .steps-nav-detail .nav-btn-detail {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: 2px solid #bfa895;
+            background: rgba(255,255,255,0.7);
+            backdrop-filter: blur(4px);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            font-weight: 700;
+            color: #555;
+            transition: all 0.3s ease;
+            user-select: none;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .card-4 .recipe-detail .steps-nav-detail .nav-btn-detail:hover {
+            background: #bfa895;
+            color: #fff;
+            border-color: #bfa895;
+        }
+
+        .card-4 .recipe-detail .steps-nav-detail .nav-btn-detail:active {
+            transform: scale(0.92);
+        }
+
+        .card-4 .recipe-detail .steps-nav-detail .step-dots-detail {
+            display: flex;
+            gap: 6px;
+            align-items: center;
+        }
+
+        .card-4 .recipe-detail .steps-nav-detail .step-dot-detail {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #d5cfc7;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .card-4 .recipe-detail .steps-nav-detail .step-dot-detail.active {
+            background: #bfa895;
+            width: 18px;
+            border-radius: 4px;
+        }
+
+        .card-4 .recipe-detail .step-counter-detail {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            background: rgba(0,0,0,0.5);
+            backdrop-filter: blur(4px);
+            color: #fff;
+            padding: 3px 10px;
+            border-radius: 16px;
+            font-size: 10px;
+            font-weight: 600;
+            z-index: 3;
+            pointer-events: none;
+        }
+
+        .card-4 .recipe-detail .swipe-hint-detail {
+            display: none;
+            position: absolute;
+            right: 6px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 5;
+            padding: 8px 10px;
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(8px);
+            border-radius: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            font-family: 'Unbounded', sans-serif;
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            pointer-events: none;
+            opacity: 0.7;
+            transition: opacity 0.8s ease;
+            
+            background: linear-gradient(135deg, #1a1a2e 0%, #2d2d44 15%, #6b4c6b 30%, #b8867a 45%, #d4a88a 55%, #b8867a 65%, #6b4c6b 80%, #2d2d44 90%, #1a1a2e 100%);
+            background-size: 300% 300%;
+            animation: pearlShimmer 7s ease-in-out infinite;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .card-4 .recipe-detail .swipe-hint-detail::after {
+            content: '→';
+            display: block;
+            writing-mode: horizontal-tb;
+            font-size: 12px;
+            margin-top: 3px;
+            -webkit-text-fill-color: transparent;
+            background: inherit;
+            -webkit-background-clip: text;
+            background-clip: text;
+        }
+
+        @media (max-width: 768px) {
+            .card-4 .recipe-detail .swipe-hint-detail {
+                display: block;
+                right: 4px;
+                padding: 6px 8px;
+                font-size: 8px;
+            }
+            .card-4 .recipe-detail .swipe-hint-detail::after {
+                font-size: 10px;
+            }
+        }
+
+        .card-4 .recipe-detail .swipe-hint-detail.hidden {
+            opacity: 0;
+        }
+
+        .card-4 .recipe-detail .back-from-recipe {
+            display: inline-block;
+            margin-top: 8px;
+            font-family: 'Unbounded', sans-serif;
+            font-size: 11px;
+            font-weight: 700;
+            color: #bfa895;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+            background: none;
+            padding: 4px 0;
+        }
+
+        .card-4 .recipe-detail .back-from-recipe:hover {
+            color: #a0806a;
+            transform: translateX(-2px);
         }
 
         .footer-note {
@@ -1063,7 +1745,7 @@
 
     <main class="cards-grid">
 
-        <!-- КАРТОЧКА 1 — ЗАФИКСИРОВАНА -->
+        <!-- КАРТОЧКА 1 -->
         <article class="card card-1">
             <div class="card-topbar">
                 <div class="brand-logo">
@@ -1103,7 +1785,7 @@
             </div>
         </article>
 
-        <!-- КАРТОЧКА 2 — ЗАФИКСИРОВАНА -->
+        <!-- КАРТОЧКА 2 -->
         <article class="card card-2">
             <div class="card-topbar">
                 <div class="brand-logo">
@@ -1232,26 +1914,160 @@
 
         <!-- КАРТОЧКА 3 -->
         <article class="card card-3">
-            <div class="card-topbar"><div class="brand-logo"></div></div>
-            <h2 class="title">Готовое решение<br>для ужина</h2>
-            <p class="subtitle">Замороженные котлеты в стильной<br>упаковке. Готовьте быстро и вкусно.</p>
-            <div class="product-mockup-area">
-                <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=600&q=80" alt="Упаковка котлет" class="box-mockup">
-                <div class="pointer-tag pt-style-pkg">стильная<br>упаковка</div>
-                <div class="pointer-tag pt-transparent-pkg">прозрачный<br>пакет</div>
-                <div class="pointer-tag pt-instructions">инструкция внутри</div>
+            <div class="card-topbar">
+                <div class="brand-logo"></div>
+                <h2 class="card-title">Сертификация</h2>
+            </div>
+
+            <div class="gallery-wrapper" id="galleryWrapper">
+                <div class="gallery-track" id="galleryTrack">
+                    <div class="gallery-slide">
+                        <img src="https://storage.yandexcloud.net/investiciirus/%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F/dek1.png" alt="Декларация 1" loading="lazy">
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://storage.yandexcloud.net/investiciirus/%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F/dek2.png" alt="Декларация 2" loading="lazy">
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://storage.yandexcloud.net/investiciirus/%D0%B4%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F/dek3.png" alt="Декларация 3" loading="lazy">
+                    </div>
+                    <div class="gallery-slide">
+                        <img src="https://storage.yandexcloud.net/prfoto/5d608bae-3a54-469a-9651-7b3ea1552689.jpeg" alt="Этикетка" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="swipe-hint" id="swipeHint">Листать</div>
+                <div class="touch-indicator" id="touchIndicator">→ свайп</div>
+
+                <div class="nav-arrows" id="navArrows">
+                    <button class="nav-arrow" id="prevArrow">‹</button>
+                    <div class="nav-dots" id="navDots">
+                        <span class="nav-dot active" data-index="0"></span>
+                        <span class="nav-dot" data-index="1"></span>
+                        <span class="nav-dot" data-index="2"></span>
+                        <span class="nav-dot" data-index="3"></span>
+                    </div>
+                    <button class="nav-arrow" id="nextArrow">›</button>
+                </div>
             </div>
         </article>
 
         <!-- КАРТОЧКА 4 -->
         <article class="card card-4">
-            <div class="card-topbar"><div class="brand-logo"></div></div>
-            <h2 class="title">Подходит всей семье</h2>
+            <div class="card-topbar">
+                <div class="brand-logo"></div>
+                <h2 class="card-title">Подходит всей семье</h2>
+            </div>
+
             <div class="grid-2x2">
                 <div class="grid-item"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=300&q=80" alt="Для детей"><div class="caption">для детей</div></div>
                 <div class="grid-item"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=300&q=80" alt="С гарниром"><div class="caption">с гарниром</div></div>
                 <div class="grid-item"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=300&q=80" alt="В бургере"><div class="caption">в бургере</div></div>
                 <div class="grid-item"><img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=300&q=80" alt="Быстрое приготовление"><div class="caption">быстрое приготовление</div></div>
+            </div>
+
+            <!-- КНОПКА RUSSKy -->
+            <button class="recipes-toggle" id="recipesToggle">
+                <span>
+                    <span class="heart">❤</span>
+                    RUSSKy делится рецептами
+                    <span class="icon">▼</span>
+                </span>
+            </button>
+
+            <!-- СПИСОК РЕЦЕПТОВ -->
+            <div class="recipes-list" id="recipesList">
+                <ul>
+                    <li onclick="openRecipe('loko-moko')">
+                        <span class="recipe-icon">🍛</span>
+                        Локо-Моко (Гавайская классика)
+                        <span class="recipe-arrow">→</span>
+                    </li>
+                    <li onclick="window.open('#', '_blank')">
+                        <span class="recipe-icon">🍝</span>
+                        Быстрая паста с мясным соусом
+                        <span class="recipe-arrow">→</span>
+                    </li>
+                    <li onclick="window.open('#', '_blank')">
+                        <span class="recipe-icon">🧀</span>
+                        Котлеты под сырной «шубой» в духовке
+                        <span class="recipe-arrow">→</span>
+                    </li>
+                    <li onclick="window.open('#', '_blank')">
+                        <span class="recipe-icon">🍔</span>
+                        Бургер
+                        <span class="recipe-arrow">→</span>
+                    </li>
+                    <li onclick="window.open('#', '_blank')">
+                        <span class="recipe-icon">🥩</span>
+                        Классическая котлета по-домашнему
+                        <span class="recipe-arrow">→</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- ДЕТАЛЬНЫЙ РЕЦЕПТ ЛОКО-МОКО -->
+            <div class="recipe-detail" id="recipeDetail">
+                <div class="recipe-header-detail">
+                    <h3>Локо-Моко</h3>
+                    <div class="subtitle-detail">Сытное блюдо, где мясные соки идеально пропитывают рис.</div>
+                    <div class="ingredients-detail">
+                        <strong>Ингредиенты:</strong>
+                        <span>Бургерные котлеты — 2 шт.</span>
+                        <span>Отварной белый рис — 2 порции</span>
+                        <span>Яйца куриные — 2 шт.</span>
+                        <span>Бульон — 250 мл</span>
+                        <span>Сливочное масло — 20 г</span>
+                        <span>Мука — 1 ст. л.</span>
+                        <span>Соевый соус — 1 ст. л.</span>
+                    </div>
+                </div>
+
+                <div class="steps-gallery-detail" id="stepsGalleryDetail">
+                    <div class="steps-track-detail" id="stepsTrackDetail">
+                        <!-- ШАГ 1 -->
+                        <div class="step-slide-detail">
+                            <img src="https://storage.yandexcloud.net/recept1/1/shag1.jpeg" alt="Шаг 1" class="step-image-detail" loading="lazy">
+                            <div class="step-label-detail"><span class="step-num-detail">Шаг 1.</span> Обжарка: Пожарьте котлеты на сковороде до готовности. Переложите на тарелку и накройте фольгой.</div>
+                        </div>
+                        <!-- ШАГ 2 -->
+                        <div class="step-slide-detail">
+                            <img src="https://storage.yandexcloud.net/recept1/1/shag2.jpeg" alt="Шаг 2" class="step-image-detail" loading="lazy">
+                            <div class="step-label-detail"><span class="step-num-detail">Шаг 2.</span> Соус: В ту же сковороду, где жарилось мясо, добавьте сливочное масло и муку. Обжаривайте 1 минуту, помешивая.</div>
+                        </div>
+                        <!-- ШАГ 3 -->
+                        <div class="step-slide-detail">
+                            <img src="https://storage.yandexcloud.net/recept1/1/shag3.jpeg" alt="Шаг 3" class="step-image-detail" loading="lazy">
+                            <div class="step-label-detail"><span class="step-num-detail">Шаг 3.</span> Загустение: Тонкой струйкой влейте теплый бульон и соевый соус. Варите на медленном огне до загустения соуса.</div>
+                        </div>
+                        <!-- ШАГ 4 -->
+                        <div class="step-slide-detail">
+                            <img src="https://storage.yandexcloud.net/recept1/1/shag4.jpeg" alt="Шаг 4" class="step-image-detail" loading="lazy">
+                            <div class="step-label-detail"><span class="step-num-detail">Шаг 4.</span> Яйцо: На отдельной сковороде пожарьте две глазуньи (желток должен остаться жидким).</div>
+                        </div>
+                        <!-- ШАГ 5 -->
+                        <div class="step-slide-detail">
+                            <img src="https://storage.yandexcloud.net/recept1/1/shag5.jpeg" alt="Шаг 5" class="step-image-detail" loading="lazy">
+                            <div class="step-label-detail"><span class="step-num-detail">Шаг 5.</span> Сборка: Выложите на тарелку горку горячего риса. Сверху положите котлету. Обильно полейте соусом и увенчайте яйцом.</div>
+                        </div>
+                    </div>
+
+                    <div class="step-counter-detail" id="stepCounterDetail">1 / 5</div>
+                    <div class="swipe-hint-detail" id="swipeHintDetail">Листать</div>
+
+                    <div class="steps-nav-detail" id="stepsNavDetail">
+                        <button class="nav-btn-detail" id="prevStepDetail">‹</button>
+                        <div class="step-dots-detail" id="stepDotsDetail">
+                            <span class="step-dot-detail active" data-index="0"></span>
+                            <span class="step-dot-detail" data-index="1"></span>
+                            <span class="step-dot-detail" data-index="2"></span>
+                            <span class="step-dot-detail" data-index="3"></span>
+                            <span class="step-dot-detail" data-index="4"></span>
+                        </div>
+                        <button class="nav-btn-detail" id="nextStepDetail">›</button>
+                    </div>
+                </div>
+
+                <button class="back-from-recipe" onclick="closeRecipe()">← Назад к рецептам</button>
             </div>
         </article>
 
@@ -1262,6 +2078,7 @@
     </footer>
 
     <script>
+        // ===== ВКЛАДКИ КАРТОЧКИ 2 =====
         document.querySelectorAll('.card-2 .tab-btn').forEach(btn => {
             btn.addEventListener('click', function() {
                 const parent = this.closest('.card-2');
@@ -1273,6 +2090,217 @@
             });
         });
 
+        // ===== ГАЛЕРЕЯ КАРТОЧКИ 3 =====
+        document.addEventListener('DOMContentLoaded', function() {
+            const track = document.getElementById('galleryTrack');
+            const dots = document.querySelectorAll('.nav-dot');
+            const prevBtn = document.getElementById('prevArrow');
+            const nextBtn = document.getElementById('nextArrow');
+            const swipeHint = document.getElementById('swipeHint');
+            const slides = track.querySelectorAll('.gallery-slide');
+            let currentIndex = 0;
+            const totalSlides = slides.length;
+            let touchStartX = 0;
+            let touchEndX = 0;
+            let isSwiping = false;
+
+            function updateGallery(index, animate = true) {
+                if (index < 0) index = totalSlides - 1;
+                if (index >= totalSlides) index = 0;
+                currentIndex = index;
+                track.style.transition = animate ? 'transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94)' : 'none';
+                track.style.transform = `translateX(-${currentIndex * 100}%)`;
+                
+                dots.forEach((dot, i) => {
+                    dot.classList.toggle('active', i === currentIndex);
+                });
+
+                if (swipeHint && !swipeHint.classList.contains('hidden')) {
+                    swipeHint.classList.add('hidden');
+                }
+            }
+
+            if (prevBtn && nextBtn) {
+                prevBtn.addEventListener('click', () => updateGallery(currentIndex - 1));
+                nextBtn.addEventListener('click', () => updateGallery(currentIndex + 1));
+            }
+
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', () => {
+                    if (currentIndex !== index) {
+                        updateGallery(index);
+                    }
+                });
+            });
+
+            const wrapper = document.getElementById('galleryWrapper');
+            
+            wrapper.addEventListener('touchstart', (e) => {
+                touchStartX = e.changedTouches[0].screenX;
+                isSwiping = true;
+            }, { passive: true });
+
+            wrapper.addEventListener('touchend', (e) => {
+                if (!isSwiping) return;
+                touchEndX = e.changedTouches[0].screenX;
+                const diff = touchStartX - touchEndX;
+                if (Math.abs(diff) > 40) {
+                    if (diff > 0) {
+                        updateGallery(currentIndex + 1);
+                    } else {
+                        updateGallery(currentIndex - 1);
+                    }
+                }
+                isSwiping = false;
+            }, { passive: true });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowLeft') updateGallery(currentIndex - 1);
+                if (e.key === 'ArrowRight') updateGallery(currentIndex + 1);
+            });
+
+            updateGallery(0, false);
+
+            setTimeout(() => {
+                if (swipeHint && !swipeHint.classList.contains('hidden')) {
+                    swipeHint.classList.add('hidden');
+                }
+            }, 8000);
+        });
+
+        // ===== КНОПКА RUSSKy =====
+        document.addEventListener('DOMContentLoaded', function() {
+            const toggleBtn = document.getElementById('recipesToggle');
+            const recipesList = document.getElementById('recipesList');
+
+            if (toggleBtn && recipesList) {
+                toggleBtn.addEventListener('click', function() {
+                    this.classList.toggle('active');
+                    recipesList.classList.toggle('open');
+                    // Закрываем детальный рецепт если открыт
+                    const detail = document.getElementById('recipeDetail');
+                    if (detail.classList.contains('open')) {
+                        detail.classList.remove('open');
+                    }
+                });
+            }
+        });
+
+        // ===== ОТКРЫТИЕ РЕЦЕПТА =====
+        function openRecipe(name) {
+            if (name === 'loko-moko') {
+                const detail = document.getElementById('recipeDetail');
+                const list = document.getElementById('recipesList');
+                const toggle = document.getElementById('recipesToggle');
+                
+                // Закрываем список рецептов
+                list.classList.remove('open');
+                toggle.classList.remove('active');
+                
+                // Открываем детальный рецепт
+                detail.classList.add('open');
+                
+                // Инициализируем галерею шагов
+                initRecipeGallery();
+            }
+        }
+
+        function closeRecipe() {
+            const detail = document.getElementById('recipeDetail');
+            detail.classList.remove('open');
+        }
+
+        // ===== ГАЛЕРЕЯ ШАГОВ В РЕЦЕПТЕ =====
+        function initRecipeGallery() {
+            const track = document.getElementById('stepsTrackDetail');
+            const dots = document.querySelectorAll('#stepDotsDetail .step-dot-detail');
+            const prevBtn = document.getElementById('prevStepDetail');
+            const nextBtn = document.getElementById('nextStepDetail');
+            const counter = document.getElementById('stepCounterDetail');
+            const swipeHint = document.getElementById('swipeHintDetail');
+            const slides = track.querySelectorAll('.step-slide-detail');
+            let currentIndex = 0;
+            const totalSlides = slides.length;
+            let touchStartX = 0;
+            let touchEndX = 0;
+            let isSwiping = false;
+
+            function updateSteps(index, animate = true) {
+                if (index < 0) index = totalSlides - 1;
+                if (index >= totalSlides) index = 0;
+                currentIndex = index;
+                track.style.transition = animate ? 'transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94)' : 'none';
+                track.style.transform = `translateX(-${currentIndex * 100}%)`;
+                
+                dots.forEach((dot, i) => {
+                    dot.classList.toggle('active', i === currentIndex);
+                });
+
+                if (counter) {
+                    counter.textContent = `${currentIndex + 1} / ${totalSlides}`;
+                }
+
+                if (swipeHint && !swipeHint.classList.contains('hidden')) {
+                    swipeHint.classList.add('hidden');
+                }
+            }
+
+            // Удаляем старые обработчики, чтобы не дублировать
+            const newPrevBtn = prevBtn.cloneNode(true);
+            const newNextBtn = nextBtn.cloneNode(true);
+            prevBtn.parentNode.replaceChild(newPrevBtn, prevBtn);
+            nextBtn.parentNode.replaceChild(newNextBtn, nextBtn);
+
+            newPrevBtn.addEventListener('click', () => updateSteps(currentIndex - 1));
+            newNextBtn.addEventListener('click', () => updateSteps(currentIndex + 1));
+
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', () => {
+                    if (currentIndex !== index) {
+                        updateSteps(index);
+                    }
+                });
+            });
+
+            const wrapper = document.getElementById('stepsGalleryDetail');
+            
+            wrapper.addEventListener('touchstart', (e) => {
+                touchStartX = e.changedTouches[0].screenX;
+                isSwiping = true;
+            }, { passive: true });
+
+            wrapper.addEventListener('touchend', (e) => {
+                if (!isSwiping) return;
+                touchEndX = e.changedTouches[0].screenX;
+                const diff = touchStartX - touchEndX;
+                if (Math.abs(diff) > 40) {
+                    if (diff > 0) {
+                        updateSteps(currentIndex + 1);
+                    } else {
+                        updateSteps(currentIndex - 1);
+                    }
+                }
+                isSwiping = false;
+            }, { passive: true });
+
+            // Клавиатура для детального рецепта
+            document.addEventListener('keydown', function handler(e) {
+                const detail = document.getElementById('recipeDetail');
+                if (!detail.classList.contains('open')) return;
+                if (e.key === 'ArrowLeft') updateSteps(currentIndex - 1);
+                if (e.key === 'ArrowRight') updateSteps(currentIndex + 1);
+            });
+
+            updateSteps(0, false);
+
+            setTimeout(() => {
+                if (swipeHint && !swipeHint.classList.contains('hidden')) {
+                    swipeHint.classList.add('hidden');
+                }
+            }, 6000);
+        }
+
+        // ===== ДОЖДЬ =====
         document.addEventListener('DOMContentLoaded', function() {
             const container = document.getElementById('rainContainer');
             if (!container) return;
